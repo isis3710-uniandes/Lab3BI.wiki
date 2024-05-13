@@ -7,3 +7,5 @@
 [Modelo multidimensional](https://github.com/isis3710-uniandes/Lab3BI/blob/main/Modelo%20Multidimensional.png)
 
 [Consultas SQL](https://github.com/isis3710-uniandes/Lab3BI/tree/main/Consultas%20sql)
+
+[Diseño ETL](https://github.com/isis3710-uniandes/Lab3BI/blob/main/DisenoETLLab3BI.xlsx)
