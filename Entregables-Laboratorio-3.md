@@ -1,1 +1,4 @@
+[Documento](https://github.com/isis3710-uniandes/Lab3BI/blob/main/lab3_BI.pdf)
 [Video](https://youtu.be/oPEhe9GA6V4)
+[Json ETL Final](https://github.com/isis3710-uniandes/Lab3BI/blob/main/flow_lab3bi202401.json5)
+[Consultas SQL](https://github.com/isis3710-uniandes/Lab3BI/tree/main/Consultas%20sql)
